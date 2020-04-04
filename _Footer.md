@@ -1,1 +1,1 @@
-Selamat datang di web <a href="https://arentin.blogspot.com/2020/02/sewa-bus-semarang-murah-harganya.html" >Sewa Bus Semarang</a>
+Selamat datang di web <a href="https://arentin.blogspot.com" >Sewa Bus Semarang</a>
